@@ -7,3 +7,11 @@ allowBuilds:
 ignoredBuiltDependencies:
   - '@swc/core'
   - esbuild
+
+# Release-age floor for every pnpm resolve of this project, Renovate's lock refresh included:
+# pnpm skips a version published less than this many minutes ago, and fails when no version in
+# range is old enough. Renovate passes pnpm no floor of its own (home-infrastructure#1373).
+# 2 days is the shortest age Renovate waits (security fixes), so the floor never refuses an
+# update Renovate proposes. pnpm 10.16 and later read it here; pnpm 11 no longer reads it from
+# .npmrc.
+minimumReleaseAge: 2880
