@@ -44,6 +44,6 @@
     "@types/passport": "^1.0.17",
     "@types/passport-oauth2": "^1.8.0",
     "@xmcp-dev/compiler": "1.15.0",
-    "tsx": "^4.23.15"
+    "tsx": "^4.23.16"
   }
 }
