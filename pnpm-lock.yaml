@@ -27,8 +27,8 @@ importers:
         specifier: ^1.8.0
         version: 1.8.0
       xmcp:
-        specifier: 1.15.0
-        version: 1.15.0(@modelcontextprotocol/server@2.6.0)(zod@4.6.7)
+        specifier: 1.17.0
+        version: 1.17.0(@modelcontextprotocol/server@2.6.0)(zod@4.6.7)
       zod:
         specifier: 4.6.7
         version: 4.6.7
@@ -47,7 +47,7 @@ importers:
         version: 1.8.0
       '@xmcp-dev/compiler':
         specifier: 1.17.0
-        version: 1.17.0(postcss@8.5.35)(xmcp@1.15.0(@modelcontextprotocol/server@2.6.0)(zod@4.6.7))(zod@4.6.7)
+        version: 1.17.0(postcss@8.5.35)(xmcp@1.17.0(@modelcontextprotocol/server@2.6.0)(zod@4.6.7))(zod@4.6.7)
       tsx:
         specifier: ^4.23.16
         version: 4.23.16
@@ -999,8 +999,8 @@ packages:
   wrappy@1.0.2:
     resolution: {integrity: sha512-l4Sp/DRseor9wL6EvV2+TuQn63dMkPjZ/sp9XkghTEbV9KlPS1xUsZ3u7/IQO4wxtcFB4bgpQPRcR3QCvezPcQ==}
 
-  xmcp@1.15.0:
-    resolution: {integrity: sha512-0/7xvAWYDbYugSMptCvOUpi/zwPV4diEZtxl9Y0z17cVe8R9SbsXpZejt/9oHJhgUWMyELmtHfvsssoYaKtoRA==}
+  xmcp@1.17.0:
+    resolution: {integrity: sha512-xj5DLRa1znDZJfSF8RYu7cSiwYA+5LM5Zor5AWjpdc5mA/m5cqsHxqSEWSTGAY49LwFGH6PRONMSvwF86zo8gg==}
     engines: {node: '>=22.12'}
     hasBin: true
     peerDependencies:
@@ -1409,13 +1409,13 @@ snapshots:
       '@types/http-errors': 2.0.5
       '@types/node': 26.6.12
 
-  '@xmcp-dev/compiler@1.17.0(postcss@8.5.35)(xmcp@1.15.0(@modelcontextprotocol/server@2.6.0)(zod@4.6.7))(zod@4.6.7)':
+  '@xmcp-dev/compiler@1.17.0(postcss@8.5.35)(xmcp@1.17.0(@modelcontextprotocol/server@2.6.0)(zod@4.6.7))(zod@4.6.7)':
     dependencies:
       '@rspack/core': 2.3.7
       postcss-loader: 8.2.2(@rspack/core@2.3.7)(postcss@8.5.35)(typescript@5.9.3)
       ts-checker-rspack-plugin: 1.9.1(@rspack/core@2.3.7)(typescript@5.9.3)
       typescript: 5.9.3
-      xmcp: 1.15.0(@modelcontextprotocol/server@2.6.0)(zod@4.6.7)
+      xmcp: 1.17.0(@modelcontextprotocol/server@2.6.0)(zod@4.6.7)
       zod: 4.6.7
     transitivePeerDependencies:
       - '@module-federation/runtime-tools'
@@ -1945,7 +1945,7 @@ snapshots:
 
   wrappy@1.0.2: {}
 
-  xmcp@1.15.0(@modelcontextprotocol/server@2.6.0)(zod@4.6.7):
+  xmcp@1.17.0(@modelcontextprotocol/server@2.6.0)(zod@4.6.7):
     dependencies:
       zod: 4.6.7
     optionalDependencies:
