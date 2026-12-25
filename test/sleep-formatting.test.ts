@@ -72,6 +72,44 @@ test('formats the shared sleep payload without changing fields or units', () => 
   });
 });
 
+test('rounds each stage and adjustment into its own field', () => {
+  const result = formatSleep({
+    ...sleep,
+    score: {
+      ...sleep.score!,
+      stage_summary: {
+        ...sleep.score!.stage_summary,
+        total_in_bed_time_milli: 29_999,
+        total_awake_time_milli: 30_000,
+        total_light_sleep_time_milli: 90_000,
+        total_slow_wave_sleep_time_milli: 150_000,
+        total_rem_sleep_time_milli: 210_000,
+      },
+      sleep_needed: {
+        baseline_milli: 28_800_000,
+        need_from_sleep_debt_milli: -29_999,
+        need_from_recent_strain_milli: -30_000,
+        need_from_recent_nap_milli: -90_000,
+      },
+    },
+  });
+  assert.deepEqual(result.sleep_stages, {
+    total_in_bed: '0 minutes',
+    awake: '1 minutes',
+    light_sleep: '2 minutes',
+    deep_sleep: '3 minutes',
+    rem_sleep: '4 minutes',
+    sleep_cycles: 5,
+    disturbances: 7,
+  });
+  assert.deepEqual(result.sleep_needed, {
+    baseline: '8.0 hours',
+    debt_adjustment: '-0 minutes',
+    strain_adjustment: '-1 minutes',
+    nap_adjustment: '-2 minutes',
+  });
+});
+
 test('adds cycle_id without changing the shared sleep fields', () => {
   const { cycle_id: cycleId, ...sharedFields } = formatSleep(sleep, 1234);
 
